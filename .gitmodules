@@ -13,3 +13,9 @@
 [submodule "plugins/PlushieHunt"]
 	path = plugins/PlushieHunt
 	url = https://github.com/HytaleThankmas/PlushieHunt
+[submodule "plugins/thankmas-vote"]
+	path = plugins/thankmas-vote
+	url = https://github.com/HytaleThankmas/thankmas-vote
+[submodule "plugins/trigger-server-transfer"]
+	path = plugins/trigger-server-transfer
+	url = https://github.com/HytaleThankmas/trigger-server-transfer
