@@ -9,3 +9,6 @@ gradle.properties.local
 *.ipr
 *.iws
 out/
+
+.env
+/libs

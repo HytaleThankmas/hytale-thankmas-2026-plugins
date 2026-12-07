@@ -4,3 +4,18 @@
 [submodule "plugins/hytale-x-tiltify"]
 	path = plugins/hytale-x-tiltify
 	url = https://github.com/HytaleThankmas/hytale-x-tiltify
+[submodule "plugins/thankmas-delivery"]
+	path = plugins/thankmas-delivery
+	url = https://github.com/HytaleThankmas/thankmas-delivery
+[submodule "plugins/thankmas-quests"]
+	path = plugins/thankmas-quests
+	url = https://github.com/HytaleThankmas/thankmas-quests
+[submodule "plugins/PlushieHunt"]
+	path = plugins/PlushieHunt
+	url = https://github.com/HytaleThankmas/PlushieHunt
+[submodule "plugins/thankmas-vote"]
+	path = plugins/thankmas-vote
+	url = https://github.com/HytaleThankmas/thankmas-vote
+[submodule "plugins/trigger-server-transfer"]
+	path = plugins/trigger-server-transfer
+	url = https://github.com/HytaleThankmas/trigger-server-transfer
