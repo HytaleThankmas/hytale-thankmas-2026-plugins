@@ -14,5 +14,7 @@ include(
     ":plugins:thankmas-vault",
     "plugins:thankmas-delivery",
     "plugins:PlushieHunt",
-    ":plugins:thankmas-quests"
+    ":plugins:thankmas-quests",
+    ":plugins:thankmas-vote",
+    ":plugins:trigger-server-transfer"
 )

@@ -1,3 +1,5 @@
+import gg.ginco.hygradle.tasks.RunAllModsTask
+
 plugins {
     id("gg.ginco.hygradle.workspace")
     kotlin("jvm") version "2.3.21" apply false
@@ -5,12 +7,11 @@ plugins {
 }
 
 hytaleWorkspace {
-    serverVersion = "0.7.7"
+    serverVersion = "0.8.0-pre.8"
 }
 
-tasks.named("runAllMods") {
-    val jars = property("pluginJars") as ConfigurableFileCollection
-    jars.from(fileTree("libs") {
+tasks.named<RunAllModsTask>("runAllMods") {
+    pluginJars.from(fileTree("libs") {
         include("*.jar")
         include("*.zip")
     })
